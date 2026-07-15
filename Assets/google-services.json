@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "399107042560",
+    "project_id": "ytt-archive",
+    "storage_bucket": "ytt-archive.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:399107042560:android:93d86811598605819917e5",
+        "android_client_info": {
+          "package_name": "hk.ust.yttARchive"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBx2C7f_LUE63Zu49EqfNqDWM2lZvWuEfE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

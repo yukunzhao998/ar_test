@@ -1,0 +1,780 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: LanguageTable_en
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 0da86a29f762c440ebb2a1ec49716fd6, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 2614866468864
+    m_Localized: MAP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4445721347481600
+    m_Localized: JOURNAL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4445806877728768
+    m_Localized: SETTINGS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4473323105804288
+    m_Localized: 'JOURNAL
+
+      PAGE'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4473442245009408
+    m_Localized: 'MAIN
+
+      MENU'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4476258061639680
+    m_Localized: YIM TIN TSAI
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4480105228263424
+    m_Localized: 'ISLAND
+
+      MAP'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4480412666552320
+    m_Localized: 'PREVIOUS
+
+      PAGE'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4480552819220480
+    m_Localized: 'NEXT
+
+      PAGE'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4480656871514112
+    m_Localized: PAGE 1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4482460036358144
+    m_Localized: PAGE 2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5070584252719104
+    m_Localized: 'NEXT
+
+      FUN FACT'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5071068048908288
+    m_Localized: 'NEXT
+
+      ANIMAL'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5071246520737792
+    m_Localized: 'PREVIOUS
+
+      ANIMAL'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5071999612215296
+    m_Localized: 'GREAT BLUE
+
+      MUDSKIPPER'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5073121496260608
+    m_Localized: 'HABITAT: SALT PAN'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5073403655479296
+    m_Localized: LAND SURFER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5073525399347200
+    m_Localized: Mudskippers are unique among the fish because they are "fish that
+      walks". Not only can it leave the water, but it also moves agilely across mudflats.
+      Its pectoral fins function like tiny limbs, assisting it in crawling and even
+      hopping on land.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5074512688177152
+    m_Localized: PERISCOPE ON THE MUDFLATS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5074674546368512
+    m_Localized: "Mudskipper\u2019s eyes are positioned high on its head, allowing
+      it to observe activity above even while in its burrow or moving across the
+      mudflat. This unique adaptation helps the mudskipper stay alert to predators
+      and locate food."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5075156983603200
+    m_Localized: 'SPLENDID
+
+      FIDDLER CRAB'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5075666469904384
+    m_Localized: 'HABITAT: SALT PAN and MANGROVE'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5075774418706432
+    m_Localized: SIZE MATTERS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5076137947422720
+    m_Localized: You can know the male and female crab by looking at their claws.
+      Females typically have two relatively small, equally sized claws. Males possess
+      one significantly enlarged claw, up to three times the size of the other, which
+      they use for attracting females and signaling to other males.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5090920243388416
+    m_Localized: SMILE N WAVE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5091039206432768
+    m_Localized: Males engage in elaborate courtship displays, wowing their oversized
+      claws to attract Females. This display is not only For attraction but also
+      to establish territory.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5092348575866880
+    m_Localized: 'CHINESE
+
+      BULLFROG'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5092644005863424
+    m_Localized: 'HABITAT: FORMER FARMLAND'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5092849627422720
+    m_Localized: GREEN GIANT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5093013553405952
+    m_Localized: The Chinese Bullfrog is a large, nocturnal species considered the
+      second largest frog in Hong Kong. Its body is yellow-green or brown-green in
+      colour and features distinctive black spots and rod-shaped wrinkles on the
+      back, making it easily identifiable.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5093646540988416
+    m_Localized: HIDDEN EARS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5093774509203456
+    m_Localized: Although lacking external ear flaps, the Chinese Bullfrog has round,
+      thin membranes called tympana located behind its eyes. These "eardrums" help
+      them locate sounds, capture insect meals, and even distinguish which "frog
+      prince" is singing.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5094122019872768
+    m_Localized: 'COLLARED
+
+      SCOPS OWL'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5094507950366720
+    m_Localized: 'HABITAT: VILLAGE'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5094564326006784
+    m_Localized: DARK KNIGHT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5094779279892480
+    m_Localized: "Equipped with elf\u2011like eyes, a facial disc that amplifies
+      sound and strong sharp claws, this small owl excels in low-light conditions,
+      allowing for effective night hunting. Their silent flight enables them to ambush
+      prey, which includes insects, small mammals and reptiles."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5094882535268352
+    m_Localized: EVASIVE EARS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5098497404559360
+    m_Localized: When threatened, the owl raises its tufts to appear larger and more
+      formidable, enhancing its defense and helping it blend into its surroundings.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5098999953481728
+    m_Localized: 'BLACK CAPPED
+
+      KINGFISHER'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5099407711133696
+    m_Localized: 'HABITAT: MANGROVE'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5099468037808128
+    m_Localized: DYNAMIC DIVER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5099670169706496
+    m_Localized: 'Known For their impressive diving skills.
+
+      They often perch
+      on low branches or rocks before swooping down to catch prey.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5100021220368384
+    m_Localized: DRESS TO IMPRESS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5100505595371520
+    m_Localized: The Glock-capped KingAsher is easily recognizable with its striking
+      black cap, bright blue wings, and iconic red bill.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5100859200364544
+    m_Localized: "You haven't unlocked any other animal. \nGo on the journal to find
+      more!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5131734038339584
+    m_Localized: "LEARN MORE \nABOUT ME!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5131867354292224
+    m_Localized: "TAKE A PHOTO \nWITH ME!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5153400344797184
+    m_Localized: SETTINGS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5154451500294144
+    m_Localized: LANGUAGE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5154554373988352
+    m_Localized: MODE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5154584942075904
+    m_Localized: RESET THE JOURNAL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5159143215194112
+    m_Localized: ENGLISH
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5159189243486208
+    m_Localized: 'NOT ON
+
+      ISLAND'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5164052463476736
+    m_Localized: ON ISLAND
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5171557579087872
+    m_Localized: RESET
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5439441823850496
+    m_Localized: Click on the animal you want to meet to unlock it directly.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5442295628292096
+    m_Localized: 'Want to learn more about this animal?
+
+      You have unlocked
+      it!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5480312770387968
+    m_Localized: Follow the signs on the map to approach the habitat to unlock animals
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5480941177790464
+    m_Localized: 'Congratulations!
+
+      You have unlocked a new animal.
+
+      You
+      can view it on your Journal page.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5491263582232576
+    m_Localized: EXIT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5491860477829120
+    m_Localized: TAKE A PHOTO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5492459793539072
+    m_Localized: "Photo saved \nsuccessfully"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5494752240721920
+    m_Localized: 'You have entered the AR mode.
+
+      Look around to place the animal
+      wherever you want on the plane!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5505781276336128
+    m_Localized: Clockwise Rotation
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5506288233472000
+    m_Localized: Counter Rotation
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5506496119955456
+    m_Localized: Scale Up
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5507306153304064
+    m_Localized: Scale Down
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5529589978750976
+    m_Localized: The Journal has been reset
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12632218563239936
+    m_Localized: ABOUT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12722485207228416
+    m_Localized: ABOUT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12726806653165568
+    m_Localized: "Our project aims to enrich knowledge and interest in Yim Tin Tsai\u2019s
+      ecology and biodiversity. By utilizing Augmented Reality (AR), we can introduce
+      the island\u2019s ecological richness, offering an innovative, interactive,
+      and stimulating learning experience when visiting YTT.\L"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12843891295248384
+    m_Localized: CREDITS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12864525064724480
+    m_Localized: Based on your current location, you appear to be outside Yim Tin
+      Tsai. We will switch you to "Not On Island" mode.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12897843881697280
+    m_Localized: Scan around and place the animals on the plane surface.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12920702028996608
+    m_Localized: PAGE 3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27825073703170048
+    m_Localized: Safety Reminder
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27825182390169600
+    m_Localized: 'Always ask a grown-up before using the YTT ARchive AR mode. Watch
+      out for other people when using YTT ARchive and be aware of your surroundings.
+
+
+      Parents
+      and guardians please note: whilst using Augmented Reality, there is a tendency
+      for users to move around to view animals, be aware of physical hazards in the
+      real world.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27825772180615168
+    m_Localized: I acknowledge and understand
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27826325451255808
+    m_Localized: I acknowledge and do not want to be reminded again
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27826760400580608
+    m_Localized: Cancel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35740533983621120
+    m_Localized: Share
+    m_Metadata:
+      m_Items: []
+  - m_Id: 68169406312583168
+    m_Localized: TAKE MY QUIZ!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 68169711200735232
+    m_Localized: QUIZ RESULTS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10000020251530
+    m_Localized: Great Blue Mudskipper
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10001983001372
+    m_Localized: Splendid Fiddler Crab
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10004013646502
+    m_Localized: Chinese Bullfrog
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10002554090032
+    m_Localized: Collared Scops Owl
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10000106481555
+    m_Localized: Black-Capped Kingfisher
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10001377619121
+    m_Localized: 'Q1. The Mudflat''s Burrowing Expert
+
+      The Great Blue Mudskipper
+      digs burrows beneath the mud. This behaviour serves multiple vital functions
+      for its survival. Which of the following statements are correct?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10000012617416
+    m_Localized: A. To refuge from predators
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10002580141938
+    m_Localized: B. To retreat during high tides
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10004006537188
+    m_Localized: C. To mate and spawn the eggs
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10001890218567
+    m_Localized: D. To maintain moisture on the body surface
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10000128795345
+    m_Localized: E. All of the above statements are correct
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10003840210348
+    m_Localized: 'Explanation: All is right! The burrow of the Great Blue Mudskipper
+      acts as a "multi-functional shelter". It not only provides a hiding place from
+      predators and a refuge against high tides, but it also plays a crucial role
+      in reproduction as a secure cradle for mating and raising the next generation.
+      The humid environment inside the burrow also helps maintain essential skin
+      moisture, which is vital for its amphibious lifestyle.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10000622591015
+    m_Localized: "Q2. Special Menu for Mudskipper\nDo you know what Great Blue Mudskipper\u2019s
+      favourite foods are? (Choose two answers among options)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10000016968959
+    m_Localized: A. Insect
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10002550906181
+    m_Localized: B. Diatom
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10004010577363
+    m_Localized: C. Other Fish
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10001902647408
+    m_Localized: D. Algae
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10002481177914
+    m_Localized: 'Explanation: The main food of Great Blue Mudskipper are diatom
+      and algae that grow on the surface of the mudflats.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10001407100550
+    m_Localized: 'Q1: The Watermelon Hero of the Crab World
+
+      The Splendid Fiddler
+      Crab has an adorable nickname: the "Watermelon Crab." Why do you think it has
+      this name?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10001033940856
+    m_Localized: A. They enjoy munching on watermelon rinds washed ashore after the
+      tide recedes.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10002762604226
+    m_Localized: B. They emit a scent similar to watermelon.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10003551448660
+    m_Localized: C. During courtship, males wave their large claws like scooping
+      watermelon with a spoon.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10001305107447
+    m_Localized: D. Its red claws and blue-green shell patterned in bold black stripes.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10003844513691
+    m_Localized: 'Explanation: The nickname "Watermelon Crab" comes from its distinctive
+      appearance. Its carapace (shell) is a bluish-green color adorned with bold
+      black stripes, resembling the pattern of a watermelon rind. Furthermore, its
+      bright red claw is reminiscent of the red flesh of a watermelon, perfectly
+      completing the fruity analogy.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10000618239504
+    m_Localized: 'Q2: The Mystery of the Tiny Mudballs
+
+      Around many burrows
+      on the mudflat, you can find small, scattered balls of sand. These are actually
+      the "handiwork" of fiddler crabs. How are these sandballs formed?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10001013105999
+    m_Localized: A. Built by the crab as defensive barriers against predators.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10002775291125
+    m_Localized: B. Formed from residual sand particles spit out after the crab filters
+      organic matter for food.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10003530335331
+    m_Localized: C. Used by the crab as decorative ornaments to attract mates.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10002451681037
+    m_Localized: 'Explanation: These little sandballs are essentially the crab''s
+      dining food waste. Fiddler crabs use their small feeding claw to scrape mud
+      into their mouths. They then filter out organic matter (like algae and microbes)
+      to eat, and the leftover sand and silt is formed into neat pellets and expelled
+      from their burrows. This unique filter-feeding method not only provides them
+      with food but also constantly aerates and turns the mud of the tidal flat.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10001368922335
+    m_Localized: 'Q1: Vanishing Treasure of Farmland
+
+      This edible frog, scientifically
+      known as the Chinese Bullfrog, was once both a pest-control helper in the rice
+      fields and a local delicacy, but is now a Class II state-protected species
+      in China. Which of the following is NOT a primary reason for its sharp population
+      decline?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10002046875048
+    m_Localized: A. Over-hunting
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10003809051666
+    m_Localized: B. Climate change
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10002483991684
+    m_Localized: C. Environmental pollution
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10003881836994
+    m_Localized: 'Explanation: The story of the Chinese Bullfrog is a miniature history
+      of environmental change. Its endangerment directly reflects the shifting relationship
+      between humans and the environment. 1. Over-hunting: Its culinary appeal and
+      hunting pressure have significantly reduced its population. 2. Agriculture
+      pollution: the heavy use of chemical pesticides and herbicides in modern agriculture
+      directly harms frogs and worsens ecological imbalance.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10000647964745
+    m_Localized: "Q2: The \u201CLong Jump Champion\u201D of the amphibian world\nThe
+      Chinese Bullfrog is known as the \"Long Jump Champion\" of the amphibian world.
+      What key advantage does this extraordinary jumping ability primarily provide
+      for its survival? (Choose two answers among options)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10002076360607
+    m_Localized: A. Avoidance of predators
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10003805015589
+    m_Localized: B. Increase hunting efficiency
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10002513231539
+    m_Localized: C. Mate Attraction
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10000195578640
+    m_Localized: D. Long distance Migration
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10002422673748
+    m_Localized: 'Explanation: The Chinese Bullfrog''s powerful leaping ability helps
+      it evade predators and improve hunting efficiency, allowing it to swiftly close
+      in on insects, small fish, and even other small frogs.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10001348104936
+    m_Localized: 'Q1: Soundscape of the Night Forest
+
+      What is the distinctive
+      call of the Collared Scops Owl?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10001197538328
+    m_Localized: A. Chirp chirp
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10003731467682
+    m_Localized: B. Gu-Gu-Gu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10002842598708
+    m_Localized: C. Koel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10000923404439
+    m_Localized: D. Whoo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10003869395957
+    m_Localized: 'Explanation: The signature sound of the Collared Scops Owl is a
+      low, slightly descending "Whoo". In the darkness, these owls rely heavily on
+      sound for communication, territorial display, and contact.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10000660423294
+    m_Localized: 'Q2: The Signal of the "Cat Ears"
+
+      Under what circumstances
+      would a Collared Scops Owl erect its ear tufts?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10001185060399
+    m_Localized: A. When it feels threatened
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10003752576917
+    m_Localized: B. To release scent and mark its territory
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10002829907715
+    m_Localized: C. To adjust its posture for increased flight speed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10000919102112
+    m_Localized: D. To display its charm and attract a mate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10002443541347
+    m_Localized: 'Explanation: Erecting its ear tufts is a significant defensive
+      signal for the Collared Scops Owl. It changes the silhouette of the head for
+      better camouflage and makes the owl appear larger and more intimidating.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10001427465325
+    m_Localized: 'Q1: Diving Alert
+
+      The Black-Capped Kingfisher is listed as
+      Vulnerable on the IUCN Red List. What is the most direct threat to its survival?'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10004114620424
+    m_Localized: A. Over-hunting
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10001816752562
+    m_Localized: B. Habitat loss
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10000458113316
+    m_Localized: C. Predator population surge
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10002234176647
+    m_Localized: D. Climate-induced plumage alteration
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10003823983984
+    m_Localized: 'Explanation: The reduction or degradation of the habitat (e.g.
+      mangroves and mudflats) directly eliminates their foraging grounds. Therefore,
+      protecting existing mangroves through conservation and restoration is the most
+      fundamental way to protect this species and its home.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10000571626747
+    m_Localized: 'Q2: Kingfisher''s Feast
+
+      In the mangrove, what are the primary
+      prey items for the Black-capped Kingfisher? (Choose two answers among options)'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10004102179391
+    m_Localized: A. Fish
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10001837833093
+    m_Localized: B. Crabs
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10000445393683
+    m_Localized: C. Butterflies
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10002229845680
+    m_Localized: D. Aquatic plant seeds
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10002498391526
+    m_Localized: 'Explanation: While an excellent fisher, the Black-capped Kingfisher
+      truly becomes a "Wetland Foodie" in the rich ecosystem of Yim Tin Tsai''s mangroves
+      and mudflats. It adapts flexibly, perching high to ambush not only fish but
+      also crustaceans, especially crabs.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 68235292742488064
+    m_Localized: 'PREVIOUS
+
+      QUIZ'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 68235709073297408
+    m_Localized: 'NEXT
+
+      QUIZ'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 68236268090134528
+    m_Localized: BACK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75966096052576256
+    m_Localized: QUIZ RESULTS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105723124652171264
+    m_Localized: Selfie
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,56 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp", "Assembly-CSharp.csproj", "{CD81CC16-49FD-374A-33FF-59BC2B3CD6D0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NativeGallery.Editor", "NativeGallery.Editor.csproj", "{6391EF73-5661-F4AD-9FF2-1938557D5D57}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NativeGallery.Runtime", "NativeGallery.Runtime.csproj", "{2917E2A3-2356-4122-2EF2-0ECA1FB02CD7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Unity.XR.Interaction.Toolkit.Samples.StarterAssets", "Unity.XR.Interaction.Toolkit.Samples.StarterAssets.csproj", "{13A2599F-908F-01F4-51ED-6EAE889EB92A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Unity.XR.Interaction.Toolkit.Samples.ARStarterAssets", "Unity.XR.Interaction.Toolkit.Samples.ARStarterAssets.csproj", "{6D5C13AA-B471-B6F0-E35C-A4FD4EA2417A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Unity.XR.Interaction.Toolkit.Samples.StarterAssets.Editor", "Unity.XR.Interaction.Toolkit.Samples.StarterAssets.Editor.csproj", "{68A6C832-6512-712B-AAE2-43E1BE9B57C6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Unity.XR.Interaction.Toolkit.Samples.ARStarterAssets.Editor", "Unity.XR.Interaction.Toolkit.Samples.ARStarterAssets.Editor.csproj", "{CBEBD061-6D5E-48B0-DE7D-D1AFC04C30A3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CD81CC16-49FD-374A-33FF-59BC2B3CD6D0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CD81CC16-49FD-374A-33FF-59BC2B3CD6D0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CD81CC16-49FD-374A-33FF-59BC2B3CD6D0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CD81CC16-49FD-374A-33FF-59BC2B3CD6D0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6391EF73-5661-F4AD-9FF2-1938557D5D57}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6391EF73-5661-F4AD-9FF2-1938557D5D57}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6391EF73-5661-F4AD-9FF2-1938557D5D57}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6391EF73-5661-F4AD-9FF2-1938557D5D57}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2917E2A3-2356-4122-2EF2-0ECA1FB02CD7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2917E2A3-2356-4122-2EF2-0ECA1FB02CD7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2917E2A3-2356-4122-2EF2-0ECA1FB02CD7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2917E2A3-2356-4122-2EF2-0ECA1FB02CD7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{13A2599F-908F-01F4-51ED-6EAE889EB92A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{13A2599F-908F-01F4-51ED-6EAE889EB92A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{13A2599F-908F-01F4-51ED-6EAE889EB92A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{13A2599F-908F-01F4-51ED-6EAE889EB92A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6D5C13AA-B471-B6F0-E35C-A4FD4EA2417A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6D5C13AA-B471-B6F0-E35C-A4FD4EA2417A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6D5C13AA-B471-B6F0-E35C-A4FD4EA2417A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6D5C13AA-B471-B6F0-E35C-A4FD4EA2417A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{68A6C832-6512-712B-AAE2-43E1BE9B57C6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{68A6C832-6512-712B-AAE2-43E1BE9B57C6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{68A6C832-6512-712B-AAE2-43E1BE9B57C6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{68A6C832-6512-712B-AAE2-43E1BE9B57C6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CBEBD061-6D5E-48B0-DE7D-D1AFC04C30A3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CBEBD061-6D5E-48B0-DE7D-D1AFC04C30A3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CBEBD061-6D5E-48B0-DE7D-D1AFC04C30A3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CBEBD061-6D5E-48B0-DE7D-D1AFC04C30A3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

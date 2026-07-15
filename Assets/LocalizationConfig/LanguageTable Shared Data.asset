@@ -1,0 +1,637 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: LanguageTable Shared Data
+  m_EditorClassIdentifier: 
+  m_TableCollectionName: LanguageTable
+  m_TableCollectionNameGuidString: 0da86a29f762c440ebb2a1ec49716fd6
+  m_Entries:
+  - m_Id: 2614866468864
+    m_Key: title_map
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4445721347481600
+    m_Key: title_journal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4445806877728768
+    m_Key: title_settings
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4473323105804288
+    m_Key: button_journal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4473442245009408
+    m_Key: button_menu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4476258061639680
+    m_Key: island_name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4480105228263424
+    m_Key: button_map
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4480412666552320
+    m_Key: previous_page
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4480552819220480
+    m_Key: next_page
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4480656871514112
+    m_Key: page_one
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4482460036358144
+    m_Key: page_two
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5070584252719104
+    m_Key: next_fun_fact
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5071068048908288
+    m_Key: next_animal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5071246520737792
+    m_Key: previous_animal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5071999612215296
+    m_Key: mudskipper_name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5073121496260608
+    m_Key: mudskipper_habitat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5073403655479296
+    m_Key: mudskipper_frame1_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5073525399347200
+    m_Key: mudskipper_frame1_desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5074512688177152
+    m_Key: mudskipper_frame2_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5074674546368512
+    m_Key: mudskipper_frame2_desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5075156983603200
+    m_Key: crab_name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5075666469904384
+    m_Key: crab_habitat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5075774418706432
+    m_Key: crab_frame1_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5076137947422720
+    m_Key: crab_frame1_desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5090920243388416
+    m_Key: crab_frame2_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5091039206432768
+    m_Key: crab_frame2_desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5092348575866880
+    m_Key: frog_name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5092644005863424
+    m_Key: frog_habitat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5092849627422720
+    m_Key: frog_frame1_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5093013553405952
+    m_Key: frog_frame1_desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5093646540988416
+    m_Key: frog_frame2_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5093774509203456
+    m_Key: frog_frame2_desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5094122019872768
+    m_Key: owl_name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5094507950366720
+    m_Key: owl_habitat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5094564326006784
+    m_Key: owl_frame1_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5094779279892480
+    m_Key: owl_frame1_desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5094882535268352
+    m_Key: owl_frame2_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5098497404559360
+    m_Key: owl_frame2_desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5098999953481728
+    m_Key: bird_name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5099407711133696
+    m_Key: bird_habitat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5099468037808128
+    m_Key: bird_frame1_name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5099670169706496
+    m_Key: bird_frame1_desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5100021220368384
+    m_Key: bird_frame2_name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5100505595371520
+    m_Key: bird_frame2_desc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5100859200364544
+    m_Key: no_other_animal_unlock_panel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5131734038339584
+    m_Key: learn_button
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5131867354292224
+    m_Key: photo_button
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5153400344797184
+    m_Key: settings_panel_name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5154451500294144
+    m_Key: settings_language
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5154554373988352
+    m_Key: settings_mode
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5154584942075904
+    m_Key: restore_text
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5159143215194112
+    m_Key: language_button
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5159189243486208
+    m_Key: not_on_island_button
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5164052463476736
+    m_Key: on_island_button
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5171557579087872
+    m_Key: restore_button
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5439441823850496
+    m_Key: not_on_island_panel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5442295628292096
+    m_Key: unlock_panel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5480312770387968
+    m_Key: on_island_panel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5480941177790464
+    m_Key: gps_popup_panel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5491263582232576
+    m_Key: exit_button
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5491860477829120
+    m_Key: photo_butto
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5492459793539072
+    m_Key: save_successful
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5494752240721920
+    m_Key: look_around_panel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5505781276336128
+    m_Key: rotate_clockwise
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5506288233472000
+    m_Key: rotate_counterclockwise
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5506496119955456
+    m_Key: scale_up
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5507306153304064
+    m_Key: scale_down
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5529589978750976
+    m_Key: reset_panel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12632218563239936
+    m_Key: about_button
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12722485207228416
+    m_Key: about_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12726806653165568
+    m_Key: about_text
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12843891295248384
+    m_Key: credit_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12864525064724480
+    m_Key: detect_text
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12897843881697280
+    m_Key: instruction_text
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12920702028996608
+    m_Key: page_three
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27825073703170048
+    m_Key: safety_warning
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27825182390169600
+    m_Key: warning_text
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27825772180615168
+    m_Key: accept_button
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27826325451255808
+    m_Key: accept_no_show_button
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27826760400580608
+    m_Key: cancel_button
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35740533983621120
+    m_Key: share_button
+    m_Metadata:
+      m_Items: []
+  - m_Id: 68169406312583168
+    m_Key: quiz_button
+    m_Metadata:
+      m_Items: []
+  - m_Id: 68169711200735232
+    m_Key: quiz_result_button
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10000020251530
+    m_Key: animal_name_0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10001983001372
+    m_Key: animal_name_1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10004013646502
+    m_Key: animal_name_2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10002554090032
+    m_Key: animal_name_3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10000106481555
+    m_Key: animal_name_4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10001377619121
+    m_Key: quiz_q_0_0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10000012617416
+    m_Key: quiz_opt_0_0_A
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10002580141938
+    m_Key: quiz_opt_0_0_B
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10004006537188
+    m_Key: quiz_opt_0_0_C
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10001890218567
+    m_Key: quiz_opt_0_0_D
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10000128795345
+    m_Key: quiz_opt_0_0_E
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10003840210348
+    m_Key: quiz_exp_0_0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10000622591015
+    m_Key: quiz_q_0_1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10000016968959
+    m_Key: quiz_opt_0_1_A
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10002550906181
+    m_Key: quiz_opt_0_1_B
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10004010577363
+    m_Key: quiz_opt_0_1_C
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10001902647408
+    m_Key: quiz_opt_0_1_D
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10002481177914
+    m_Key: quiz_exp_0_1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10001407100550
+    m_Key: quiz_q_1_0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10001033940856
+    m_Key: quiz_opt_1_0_A
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10002762604226
+    m_Key: quiz_opt_1_0_B
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10003551448660
+    m_Key: quiz_opt_1_0_C
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10001305107447
+    m_Key: quiz_opt_1_0_D
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10003844513691
+    m_Key: quiz_exp_1_0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10000618239504
+    m_Key: quiz_q_1_1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10001013105999
+    m_Key: quiz_opt_1_1_A
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10002775291125
+    m_Key: quiz_opt_1_1_B
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10003530335331
+    m_Key: quiz_opt_1_1_C
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10002451681037
+    m_Key: quiz_exp_1_1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10001368922335
+    m_Key: quiz_q_2_0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10002046875048
+    m_Key: quiz_opt_2_0_A
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10003809051666
+    m_Key: quiz_opt_2_0_B
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10002483991684
+    m_Key: quiz_opt_2_0_C
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10003881836994
+    m_Key: quiz_exp_2_0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10000647964745
+    m_Key: quiz_q_2_1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10002076360607
+    m_Key: quiz_opt_2_1_A
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10003805015589
+    m_Key: quiz_opt_2_1_B
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10002513231539
+    m_Key: quiz_opt_2_1_C
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10000195578640
+    m_Key: quiz_opt_2_1_D
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10002422673748
+    m_Key: quiz_exp_2_1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10001348104936
+    m_Key: quiz_q_3_0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10001197538328
+    m_Key: quiz_opt_3_0_A
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10003731467682
+    m_Key: quiz_opt_3_0_B
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10002842598708
+    m_Key: quiz_opt_3_0_C
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10000923404439
+    m_Key: quiz_opt_3_0_D
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10003869395957
+    m_Key: quiz_exp_3_0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10000660423294
+    m_Key: quiz_q_3_1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10001185060399
+    m_Key: quiz_opt_3_1_A
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10003752576917
+    m_Key: quiz_opt_3_1_B
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10002829907715
+    m_Key: quiz_opt_3_1_C
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10000919102112
+    m_Key: quiz_opt_3_1_D
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10002443541347
+    m_Key: quiz_exp_3_1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10001427465325
+    m_Key: quiz_q_4_0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10004114620424
+    m_Key: quiz_opt_4_0_A
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10001816752562
+    m_Key: quiz_opt_4_0_B
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10000458113316
+    m_Key: quiz_opt_4_0_C
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10002234176647
+    m_Key: quiz_opt_4_0_D
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10003823983984
+    m_Key: quiz_exp_4_0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10000571626747
+    m_Key: quiz_q_4_1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10004102179391
+    m_Key: quiz_opt_4_1_A
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10001837833093
+    m_Key: quiz_opt_4_1_B
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10000445393683
+    m_Key: quiz_opt_4_1_C
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10002229845680
+    m_Key: quiz_opt_4_1_D
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10002498391526
+    m_Key: quiz_exp_4_1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 68235292742488064
+    m_Key: previous_quiz
+    m_Metadata:
+      m_Items: []
+  - m_Id: 68235709073297408
+    m_Key: next_quiz
+    m_Metadata:
+      m_Items: []
+  - m_Id: 68236268090134528
+    m_Key: back_button
+    m_Metadata:
+      m_Items: []
+  - m_Id: 75966096052576256
+    m_Key: quiz_result_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105723124652171264
+    m_Key: selfie_mode
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 249287355238711320
+  references:
+    version: 2
+    RefIds:
+    - rid: 249287355238711320
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables,
+        asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1758818131286
